@@ -3,9 +3,10 @@
 The IAM project aimed to establish an employee onboarding process in the organization. This process involved aligning user accounts with their unique roles and logon credentials.  Adding three users to the Human Resource Directory, and two users to the IT Directory within the organization. Additionally, a security group was configured, where Graham Greene is a member and a user in the IT department.
 
 ### Skills Learned
-- Proficiency in configuring organization unit.
-- Ability to create user/administrative accounts and generate logon credentials.
+- Proficiency in configuring organization unit (OUs) and delegation control.
+- Ability to create objects within a container and generate logon credentials.
 - Enhanced knowledge of group policy and management skills.
+- Knowledge of applying the principle of least privilege for access management.
 
 ### Tools Used
 - Windows Server 2022, Azure VM resource.
